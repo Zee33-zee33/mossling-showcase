@@ -31,6 +31,7 @@ Each form has its own sleeping and curious poses. Mossling breathes, hops, naps,
 
 ## Make the woodland yours
 
+- **Learn by playing.** A replayable eight-part tutorial offers touch and desktop instructions, with a practice area that never changes your saved companion.
 - **Care and grow.** Feed berries, play and rest together to earn growth and complete daily care quests.
 - **Explore.** Send Mossling on short expeditions to the brook, grove and ridge, then welcome it home with a discovery.
 - **Collect.** Find nine illustrated treasures and unlock new habitats as your discovery journal fills up.
